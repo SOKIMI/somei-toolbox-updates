@@ -1,11 +1,11 @@
 {
-  "version": "0.4.91",
-  "notes": "SOMEI Toolbox 0.4.91",
-  "pub_date": "2026-12-03T07:57:02.823Z",
+  "version": "0.4.92",
+  "notes": "SOMEI Toolbox 0.4.92",
+  "pub_date": "2026-12-03T08:41:50.297Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHJiNnBUb3VrcHJIOG9zbG14UGR1UVhYYjhtcVBKQmMvZk81THpKZlNQdy9uK3RWY3R3emxuUXEwQnBDRDJxVWJva0tRQjNFOFlrTnEvblNaeHduV0QvbGg3emkrY3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg0NTk1CWZpbGU6U09NRUkgVG9vbGJveF8wLjQuOTFfeDY0LXNldHVwLmV4ZQplSDVDNk5HMWdJaVZwcFJGYXByNzFnWXBXTXJIQ3krUkwvQWxFb0pwRlNXYkx0OEk4VmZValRQUGFlNU83ZkNmdSt0NEtUQTRveXRBa21pcFgxQ1BEZz09Cg==",
-      "url": "https://github.com/SOKIMI/somei-toolbox-updates/releases/download/v0.4.91/SOMEI-Toolbox_0.4.91_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHJiNnBUb3VrcGdlQnBnV2oxaFVUUURqWHdTaTZEQVNoeDRNK0RMZGlOQ2xuUU4zSVo3WmFSNmpLSmxleUhjSlY3Tktyb2RQT2lvTk1BREhyckhVWTFNQVpDVzVXMFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg3Mjc3CWZpbGU6U09NRUkgVG9vbGJveF8wLjQuOTJfeDY0LXNldHVwLmV4ZQo5Zm5ZMG1RNXQzREtCUkl6VHRDeHVsNzhxOTM4LzFzTUJCSkpqRVRWbzlVc3d4em56Zm5Yc0lXZS8vbzJQYlNPczhkTi9yWFRNUzlvaThLQVhRNVhDdz09Cg==",
+      "url": "https://github.com/SOKIMI/somei-toolbox-updates/releases/download/v0.4.92/SOMEI-Toolbox_0.4.92_x64-setup.exe"
     }
   }
 }
