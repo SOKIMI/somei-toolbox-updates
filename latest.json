@@ -1,11 +1,15 @@
 {
-  "version": "0.4.99",
-  "notes": "SOMEI Toolbox 0.4.99",
-  "pub_date": "2026-12-15T14:37:10.851Z",
+  "version": "0.4.100",
+  "notes": "SOMEI Toolbox 0.4.100",
+  "pub_date": "2026-12-15T15:10:55.748Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHJiNnBUb3VrcHIyTDlQOFg2b3pCbnVYSG1HU0RWWTlBYjhkTGJJSXN6S3BwQmVlVlhQZjNZQlNKUVdlWmRlZ1lqMG5vd2tzdlI5UWN1a0J5T2poSDc4cXN4WGx6WEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ1NDI1CWZpbGU6U09NRUkgVG9vbGJveF8wLjQuOTlfeDY0LXNldHVwLmV4ZQpFN0dzbU95K2JXaDdQQ09ZYXVac1A1TlZsa0RQc2RMdmNlNkNFcE5sMGZmOEk5OS9zZmI4T1VCamNVZUtoV0ZxTUcvN2s1VnVmVTl6NHJDdEc4c3NBdz09Cg==",
-      "url": "https://github.com/SOKIMI/somei-toolbox-updates/releases/download/v0.4.99/SOMEI-Toolbox_0.4.99_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHJiNnBUb3VrcHFxcWo2VEJ2SVhPUGpUbDJKc1pvMHY2K250V0VHYTE3L1VTcUxMMWdaNHMrd1lYeGtKbGxQUFQ5Mi9UOUo4OEg2QnBKa2VWK3M3R3JQbi9ZSDZrWFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3NDQ1CWZpbGU6U09NRUktVG9vbGJveF8wLjQuMTAwX3g2NC1zZXR1cC5leGUKNDJYUjFVSG5BbmJnZExTbDZ2ZHoyUFpsU0NxM2lFS29kMnZiQ29PcFQwTWkxRzVnUnI1OFZTTm0ydHZBWjIrc0I0TGk4bndZNWtsMEllQkpPS2VZQUE9PQo=",
+      "url": "https://github.com/SOKIMI/somei-toolbox-updates/releases/download/v0.4.100/SOMEI-Toolbox_0.4.100_x64-setup.exe"
+    },
+    "windows-x86_64-core-43335c4de34eebe44e6f8e994361ffdc687b7f1a5183b9d1b983886a18a17b62": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVHJiNnBUb3VrcHBnWkl2Y01xNjRCSHp6TVh0Y3E4SmZienZIeHhnK1h0bHYzSTZmY01xeURiYjYzT3FCSU5aalZnakVoTUxSa3ppa09FNlMzQ1JSblNKS2NCTTRHMEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQ3NDU1CWZpbGU6U09NRUktVG9vbGJveF8wLjQuMTAwX3g2NC1jb3JlLmV4ZQpXcXBrdWc0RE9DUXFtOG1KQ2tzWkQ5Q1JRQWtvWkhnQzRVZ3FMZFdEZTh3VG83aGJ4WUJESlYrekgxck5ZY1QrTmFSbG9Wdzhjc0FQbzJ0anh2TjhDdz09Cg==",
+      "url": "https://github.com/SOKIMI/somei-toolbox-updates/releases/download/v0.4.100/SOMEI-Toolbox_0.4.100_x64-core.exe"
     }
   }
 }
